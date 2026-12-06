@@ -1,0 +1,9 @@
+Match Number,Date,Team 1,Team 2,Winner,Winning Details,Year,West Indiesnning Details,Team1_Batting_Runs,Team1_Batting_Balls,Team1_Batting_Fours,Team1_Batting_Sixes,Team1_Bowling_Runs,Team1_Bowling_Wickets,Team1_Bowling_Overs,Team2_Batting_Runs,Team2_Batting_Balls,Team2_Batting_Fours,Team2_Batting_Sixes,Team2_Bowling_Runs,Team2_Bowling_Wickets,Team2_Bowling_Overs
+1st match,2019-05-30,England,South Africa,England,England won by 104 runs,2019,,301.0,300.0,29.0,3.0,198,9,39.5,,,,,309,8,50.0
+5th match,2019-06-02,Bangladesh,South Africa,Bangladesh,Bangladesh won by 21 runs,2019,,309.0,300.0,37.0,3.0,305,7,50.0,,,,,321,6,50.0
+8th match,2019-06-05,South Africa,India,India,India won by 6 wickets (with 15 balls remaining),2019,,,,,,227,4,47.3,223.0,285.0,22.0,2.0,223,9,50.0
+21st match,2019-06-15,Afghanistan,South Africa,South Africa,South Africa won by 9 wickets (with 116 balls remaining) (D/L method),2019,,118.0,205.0,15.0,0.0,130,1,28.4,,,,,121,10,34.1
+25th match,2019-06-19,South Africa,New Zealand,New Zealand,New Zealand won by 4 wickets (with 3 balls remaining),2019,,,,,,244,6,48.3,237.0,292.0,24.0,3.0,234,6,49.0
+30th match,2019-06-23,Pakistan,South Africa,Pakistan,Pakistan won by 49 runs,2019,,296.0,302.0,31.0,5.0,258,9,50.0,,,,,302,7,50.0
+35th match,2019-06-28,Sri Lanka,South Africa,South Africa,South Africa won by 9 wickets (with 76 balls remaining),2019,,374.0,521.0,34.0,2.0,205,1,37.2,,,,,196,10,49.3
+45th match,2019-07-06,South Africa,Australia,South Africa,South Africa won by 10 runs,2019,,,,,,311,9,49.5,308.0,299.0,37.0,4.0,314,6,50.0
